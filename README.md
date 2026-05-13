@@ -21,7 +21,7 @@ Mishra, N. K., Singla, D., Agarwal, S., Open Source Drug Discovery Consortium, a
 
 https://doi.org/10.1166/jtt.2014.1005
 
-This tool and dataset is also available on Zenodo at 
+This tool and dataset is also available on Zenodo at https://doi.org/10.5281/zenodo.20152269
 
 
 ## About the Research
